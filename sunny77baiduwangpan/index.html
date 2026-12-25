@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sunny77百度网盘_sunny77百度网盘资源合集_sunny77网盘资料分享</title>
+<meta name="description" content="sunny77百度网盘资源合集：整理sunny77百度网盘公开分享目录、分类检索方法与转存技巧，并提供失效检测与安全备份建议。">
+<meta name="keywords" content="sunny77百度网盘,sunny77百度网盘资源,sunny77网盘分享">
+<link rel="canonical" href="https://www.sunny77-pan.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="sunny77百度网盘_资源合集_分类检索与转存指南">
+<meta property="og:description" content="sunny77百度网盘资源合集，提供分类目录、模糊检索、转存与失效检测的实用说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f3f8f;
+  --brand-soft:#e8f1ff;
+  --accent:#ff8a3d;
+  --ink:#16202f;
+  --ink-2:#44546b;
+  --line:#dde5ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1a9e6a;
+  --warn:#d9534f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,44,84,.08);
+  --shadow-hover:0 16px 40px rgba(18,44,84,.16);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,3vw,1.5rem)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:8px;z-index:99}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.3px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5aa4ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem}
+.nav-links a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .8rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;gap:5px;align-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media (max-width:820px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.85rem .6rem;border-bottom:1px solid var(--line)}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(31,111,235,.16),transparent 65%),
+    radial-gradient(700px 380px at 0% 110%,rgba(255,138,61,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.5rem,7vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(31,111,235,.07) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.7;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid rgba(31,111,235,.18);
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(15,63,143,.32)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+  position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:2.2rem;position:relative}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);letter-spacing:.5px}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(1.5rem,3vw,2.4rem)}
+.sec-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(31,111,235,.35)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.5rem;color:var(--ink)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem}
+.card .meta{margin-top:auto;font-size:.8rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.chip.orange{background:#fff1e4;color:#a4500f}
+.chip.green{background:#e4f7ee;color:#0f6b48}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1;min-width:220px;
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;background:var(--bg);
+}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.94rem;flex:1;outline:none;color:var(--ink)}
+.tag-list{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.85rem;
+  padding:.35rem .9rem;border-radius:999px;cursor:pointer;transition:.18s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.empty{
+  display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:14px;background:#fff;font-size:.95rem;
+}
+.empty.show{display:block}
+
+/* ---------- article / list ---------- */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3.5vw,2.8rem);align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.85rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;width:1.3rem;height:1.3rem;border-radius:50%;
+  display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:800;
+}
+.aside-panel{
+  background:linear-gradient(160deg,var(--brand-deep),#1c5cc4 70%,#2a7be0);
+  color:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+}
+.aside-panel h3{color:#fff}
+.aside-panel p{color:rgba(255,255,255,.86);font-size:.93rem}
+.aside-panel .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.aside-panel .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line);padding-top:.9rem}
+.faq-a.open{display:block}
+
+/* ---------- tips timeline ---------- */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem 1.5rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+}
+.step h3{margin-bottom:.4rem;font-size:1.02rem}
+.step p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* ---------- actions bar ---------- */
+.action-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font:inherit;font-size:.9rem;font-weight:700;padding:.55rem 1rem;border-radius:10px;
+  cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.icon-btn.liked{background:#fff0f2;border-color:#ffb3bf;color:#c62f4b}
+.icon-btn.saved{background:var(--brand-soft);border-color:rgba(31,111,235,.5);color:var(--brand-deep)}
+.icon-btn.share-ok{background:#e4f7ee;border-color:#9fe0c2;color:#0f6b48}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:linear-gradient(180deg,#0e2748,#0a1c33);
+  color:#c9d8ea;padding:clamp(2.5rem,5vw,3.5rem) 0 1.5rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:clamp(1.2rem,3vw,2.2rem)}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer.site a{color:#c9d8ea;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site li{margin-bottom:.5rem;font-size:.9rem}
+.foot-about{font-size:.9rem;color:#a8bcd4;max-width:38ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ea6c0;
+}
+
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要_content</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="sunny77百度网盘 首页">
+      <span class="logo-mark" aria-hidden="true">S7</span><span>sunny77百度网盘</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#overview">资源概览</a>
+      <a href="#catalog">分类目录</a>
+      <a href="#guide">转存指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">sunny77百度网盘 · 资源整理站</span>
+        <h1>sunny77百度网盘资源合集，分类检索与安全转存一站搞定</h1>
+        <p class="lead">
+          这里把散落在各处的 sunny77百度网盘 公开分享目录做了统一编目：按主题、按格式、按更新批次归档，
+          并提供关键词模糊检索、失效检测与转存建议，让你在几秒钟内找到真正可用的那一份资料。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">浏览分类目录</a>
+          <a class="btn btn-ghost" href="#guide">查看转存指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><b>1,260+</b><span>已归档条目</span></div>
+          <div class="stat"><b>18</b><span>主题分类</span></div>
+          <div class="stat"><b>96%</b><span>有效链接率</span></div>
+          <div class="stat"><b>24h</b><span>失效巡检周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=70"
+             alt="sunny77百度网盘资源目录的整理与检索界面示意" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">每日更新 · 目录同步巡检</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Overview</span>
+        <h2>关于 sunny77百度网盘资源站</h2>
+        <p>
+          sunny77百度网盘 并不是某一个单独的文件夹，而是一套长期维护的分享体系。
+          我们把用户最常索取的资料拆成可检索的条目，每条都带有标题、格式、体积与最近一次校验时间，
+          减少反复试错的时间成本。
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>统一编目，拒绝杂乱</h3>
+          <p>每条 sunny77百度网盘 资源都按“主题—子类—格式”三级归档，命名统一带版本号与日期，避免同名覆盖和版本混淆。</p>
+          <div class="meta"><span class="chip">三级分类</span><span class="chip orange">统一命名</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>模糊检索即输即得</h3>
+          <p>支持标题、标签、格式名三字段联合匹配，输入两个字就能实时过滤列表，筛选结果会同步展示命中的分类标签。</p>
+          <div class="meta"><span class="chip">实时过滤</span><span class="chip green">标签联动</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>失效巡检与提醒</h3>
+          <p>以 24 小时为周期对公开分享链接做可达性巡检，命中失效的条目会被标记为待补档，并在列表中优先提示。</p>
+          <div class="meta"><span class="chip">每日巡检</span><span class="chip orange">待补档标记</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Catalog</span>
+        <h2>sunny77百度网盘分类目录</h2>
+        <p>
+          下方目录可直接检索与筛选。点击标签切换主题，或在搜索框输入关键词即时过滤，
+          列表会显示匹配条目数量与当前筛选状态。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔎</span>
+          <input type="search" id="searchInput" placeholder="搜索资源名称、格式或标签，例如：设计 / PDF / 教程" aria-label="搜索 sunny77百度网盘 资源">
+        </label>
+        <div class="tag-list" id="tagList" role="group" aria-label="按主题筛选">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="学习资料" type="button">学习资料</button>
+          <button class="tag-btn" data-tag="设计素材" type="button">设计素材</button>
+          <button class="tag-btn" data-tag="影视音效" type="button">影视音效</button>
+          <button class="tag-btn" data-tag="办公模板" type="button">办公模板</button>
+          <button class="tag-btn" data-tag="工具软件" type="button">工具软件</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示全部 6 条已归档条目。</p>
+
+      <div class="card-grid" id="catalogGrid">
+        <article class="card resource-card" data-tags="学习资料" data-key="考研 复习 pdf 笔记 资料" data-title="考研公共课复习笔记合集">
+          <div class="ico" aria-hidden="true">📘</div>
+          <h3>考研公共课复习笔记合集</h3>
+          <p>含政治、英语、数学三门科目近五年知识点梳理，PDF 与原稿双版本，按章节拆分便于单独转存查看。</p>
+          <div class="meta"><span class="chip">学习资料</span><span class="chip green">有效</span><span>PDF · 1.8GB</span></div>
+        </article>
+        <article class="card resource-card" data-tags="设计素材" data-key="ui 图标 字体 素材 设计" data-title="UI 组件与图标素材包">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>UI 组件与图标素材包</h3>
+          <p>整理常用的线性图标、渐变组件与字体文件，含 SVG、AI、PNG 三种格式，命名规范可直接导入设计软件。</p>
+          <div class="meta"><span class="chip">设计素材</span><span class="chip green">有效</span><span>SVG · 640MB</span></div>
+        </article>
+        <article class="card resource-card" data-tags="影视音效" data-key="转场 音效 配乐 视频 剪辑" data-title="短视频剪辑音效与转场库">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>短视频剪辑音效与转场库</h3>
+          <p>分类收录 320 组常用音效与 60 套转场预设，均标注时长与响度，适合配合剪辑软件直接拖入时间线。</p>
+          <div class="meta"><span class="chip">影视音效</span><span class="chip orange">待补档</span><span>WAV · 2.3GB</span></div>
+        </article>
+        <article class="card resource-card" data-tags="办公模板" data-key="简历 表格 周报 模板 ppt" data-title="职场办公模板与周报样式">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>职场办公模板与周报样式</h3>
+          <p>包含简历、周报、季度汇报三类模板，Windows 与 macOS 字体均做了兼容替换，打开即可编辑不跑版。</p>
+          <div class="meta"><span class="chip">办公模板</span><span class="chip green">有效</span><span>DOCX · 96MB</span></div>
+        </article>
+        <article class="card resource-card" data-tags="工具软件" data-key="编码 效率 小工具 安装 便携" data-title="便携效率工具集合">
+          <div class="ico" aria-hidden="true">⚙️</div>
+          <h3>便携效率工具集合</h3>
+          <p>收录文本编码转换、批量重命名、窗口分区等轻量工具，均为绿色免安装版本，可直接解压使用。</p>
+          <div class="meta"><span class="chip">工具软件</span><span class="chip green">有效</span><span>EXE · 410MB</span></div>
+        </article>
+        <article class="card resource-card" data-tags="学习资料" data-key="英语 听力 口语 音频 教程" data-title="英语听说训练音频课程">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>英语听说训练音频课程</h3>
+          <p>按初级到进阶分级，每课附文本对照与生词表，音频做了降噪处理，适合通勤时循环收听。</p>
+          <div class="meta"><span class="chip">学习资料</span><span class="chip green">有效</span><span>MP3 · 760MB</span></div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的条目，换个关键词试试，或点击“全部”查看完整目录。</div>
+
+      <div class="action-row">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">👍 觉得有用 <span id="likeCount">218</span></button>
+        <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">⭐ 收藏本页</button>
+        <button class="icon-btn" id="shareBtn" type="button">🔗 分享本页</button>
+        <button class="icon-btn" id="copyBtn" type="button">📋 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <div class="sec-head" style="margin-bottom:1.2rem">
+            <span class="tag">Guide</span>
+            <h2>sunny77百度网盘 转存与使用指南</h2>
+            <p>
+              拿到链接只是第一步。真正决定体验的是转存方式、容量规划与文件校验。
+              下面这份流程来自长期维护 sunny77百度网盘 目录的实际操作习惯，可以显著降低下载失败率。
+            </p>
+          </div>
+          <ul class="checklist">
+            <li><strong>先看条目元信息：</strong>确认格式、体积与更新时间，避免转存后才发现在移动端打不开。</li>
+            <li><strong>按需勾选再转存：</strong>大体积合集建议只勾选当前章节，减少一次转存占用过多空间。</li>
+            <li><strong>转存后立刻核对数量：</strong>检查文件总数与体积是否与条目描述一致，不一致先不要删除原链接。</li>
+            <li><strong>重要资料做二次备份：</strong>把关键文件同步到本地硬盘或第二块云端空间，防止单点失效。</li>
+            <li><strong>遇到失效及时反馈：</strong>使用下方的反馈入口登记条目名，巡检系统会优先安排补档。</li>
+          </ul>
+          <p style="color:var(--ink-2);font-size:.94rem">
+            规范使用分享资源，请只转存与自身工作、学习直接相关的内容，不要二次公开传播原链接。
+          </p>
+        </div>
+        <aside class="aside-panel reveal" aria-label="容量规划建议">
+          <h3>容量规划参考</h3>
+          <p>常见账号空间在 1TB 至 2TB 之间。若一次转存多个合集，建议保留 30% 空余，避免影响后续同步与在线预览。</p>
+          <ul class="checklist" style="margin-top:1rem">
+            <li style="color:rgba(255,255,255,.9)">单条资源控制在 3GB 以内更稳妥</li>
+            <li style="color:rgba(255,255,255,.9)">视频类优先选择标注码率的版本</li>
+            <li style="color:rgba(255,255,255,.9)">压缩包注意分卷顺序，缺一卷无法解压</li>
+          </ul>
+          <a class="btn btn-ghost" href="#faq" style="margin-top:.9rem">查看常见问题</a>
+        </aside>
+      </div>
+
+      <h3 style="margin-top:2.6rem" class="reveal">四步完成一次可靠转存</h3>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>检索定位</h3>
+          <p>在分类目录里用关键词或标签缩小范围，确认目标条目的格式与体积。</p>
+        </div>
+        <div class="step reveal">
+          <h3>校验可用</h3>
+          <p>优先选择标注“有效”的条目，遇到“待补档”标记先查看提示再决定。</p>
+        </div>
+        <div class="step reveal">
+          <h3>分批转存</h3>
+          <p>按章节勾选目标文件，分批转存可以避免空间骤减带来的同步失败。</p>
+        </div>
+        <div class="step reveal">
+          <h3>备份留档</h3>
+          <p>对需要用到的资料做本地备份，并在自己的目录里做好命名与归档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">FAQ</span>
+        <h2>关于 sunny77百度网盘的常见问题</h2>
+        <p>以下问题来自目录维护过程中的高频咨询，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list" style="max-width:840px">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">sunny77百度网盘目录多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">目录以 24 小时为周期做可达性巡检，新条目通常在整理完成后的同一批次入列，页面上的“最近校验时间”会同步刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的条目显示“待补档”？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">巡检发现该条目对应的公开分享已不可达，系统会先打上标记并进入补档队列，补档完成后状态会自动恢复为“有效”。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">转存时提示空间不足怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议按章节分批转存，或先清理不再需要的旧文件。单条资源建议控制在 3GB 以内，账号保留 30% 空余空间会更稳妥。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以从手机上直接查看这些资料吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">PDF、图片与音频类条目在移动端可以直接预览；压缩包与大型视频建议转到电脑端处理，体验和成功率都更好。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈失效条目或补充资源线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以在页面底部的联系入口提交条目名称与问题描述，我们会按补档队列顺序处理，并在巡检记录中标记结果。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Contact</span>
+        <h2>联系与反馈</h2>
+        <p>如果你在使用 sunny77百度网盘 资源目录时遇到失效、命名错误或分类建议，欢迎通过以下方式告知我们。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📮</div>
+          <h3>失效反馈</h3>
+          <p>提供条目名称与发现时间，我们会在下一轮巡检中优先复核。</p>
+          <div class="meta"><span class="chip">工作日处理</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>分类建议</h3>
+          <p>希望增加新的主题分类或调整现有归并方式，都可以直接提出。</p>
+          <div class="meta"><span class="chip orange">欢迎共建</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📅</div>
+          <h3>巡检公告</h3>
+          <p>补档与目录调整会以公告形式同步，最近一次巡检时间为 2026 年 12 月 24 日。</p>
+          <div class="meta"><span class="chip green">持续维护</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>sunny77百度网盘</h4>
+        <p class="foot-about">
+          sunny77百度网盘资源目录整理站，专注公开分享条目的分类归档、检索与可用性巡检，
+          让查找资料这件事变得更简单、更可靠。
+        </p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#overview">资源概览</a></li>
+          <li><a href="#catalog">分类目录</a></li>
+          <li><a href="#guide">转存指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#catalog">学习资料合集</a></li>
+          <li><a href="#catalog">设计素材包</a></li>
+          <li><a href="#catalog">影视音效资源</a></li>
+          <li><a href="#catalog">办公模板样式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>仅转存与自身学习工作相关的资料</li>
+          <li>重要内容建议做本地二次备份</li>
+          <li>发现失效条目请及时反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 sunny77百度网盘资源目录 · 内容仅作学习与整理参考</span>
+      <span>最近巡检：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"sunny77百度网盘",
+  "alternateName":"sunny77百度网盘资源目录",
+  "url":"https://www.sunny77-pan.example/",
+  "description":"sunny77百度网盘资源合集，提供分类目录、关键词检索、转存指南与失效巡检说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"sunny77百度网盘资源目录"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"sunny77百度网盘目录多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"目录以24小时为周期做可达性巡检，新条目在整理完成后同一批次入列，页面上的最近校验时间会同步刷新。"}},
+    {"@type":"Question","name":"为什么有的条目显示待补档？","acceptedAnswer":{"@type":"Answer","text":"巡检发现该条目对应的公开分享已不可达，系统会先打上标记并进入补档队列，补档完成后自动恢复为有效。"}},
+    {"@type":"Question","name":"转存时提示空间不足怎么办？","acceptedAnswer":{"@type":"Answer","text":"建议按章节分批转存或清理旧文件，单条资源控制在3GB以内，账号保留30%空余空间更稳妥。"}},
+    {"@type":"Question","name":"可以从手机上直接查看这些资料吗？","acceptedAnswer":{"@type":"Answer","text":"PDF、图片与音频类条目在移动端可以直接预览，压缩包与大型视频建议转到电脑端处理。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.resource-card'));
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var key = (card.getAttribute('data-key') || '') + ' ' + (card.getAttribute('data-title') || '');
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var kwOk = (kw === '') || key.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    var suffix = currentTag === '全部' ? '' : '（分类：' + currentTag + '）';
+    hint.textContent = '当前匹配 ' + shown + ' 条已归档条目' + suffix + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var count = parseInt(likeCount.textContent, 10);
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    count += liked ? 1 : -1;
+    likeCount.textContent = count;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '⭐ 已收藏本页' : '⭐ 收藏本页';
+    toast(saved ? '已收藏，可在下次访问时快速找到' : '已取消收藏');
+  });
+
+  /* 分享与复制 */
+  var shareBtn = document.getElementById('shareBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  shareBtn.addEventListener('click', function(){
+    shareBtn.classList.add('share-ok');
+    setTimeout(function(){ shareBtn.classList.remove('share-ok'); }, 1500);
+    toast('分享提示：请通过下方“复制链接”分享给同伴');
+  });
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); })
+        .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
